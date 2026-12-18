@@ -150,3 +150,6 @@ with AI-assisted coding.
 
 MIT License for the original project code.
 External datasets retain their respective source terms.
+## Live Application
+
+[Launch OncoTrace](https://oncotrace-minx.streamlit.app)
